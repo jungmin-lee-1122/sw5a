@@ -698,6 +698,29 @@ export const W27_CSS = `:host{display:block}
   .jr-winter27 *,.jr-winter27 *::before,.jr-winter27 *::after{animation:none!important;transition:none!important}
   .jr-winter27.w-js [data-rv],.jr-winter27.w-js .w-h2 .ln>span,.jr-winter27.w-js .w-hero-title .ch{opacity:1!important;transform:none!important;filter:none!important}
   .jr-winter27 .w-snow{display:none}
+}
+/* ---------- 강좌시간표 (고1·고2·고3 PDF 보기/다운로드) ---------- */
+.jr-winter27 .w-tt{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:6px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);max-width:620px}
+.jr-winter27 .w-tt-lb{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:700;color:#c9d0e0;white-space:nowrap}
+.jr-winter27 .w-tt-lb svg{width:18px;height:18px;color:#ffd27a}
+.jr-winter27 .w-tt-btns{display:flex;flex-wrap:wrap;gap:10px}
+.jr-winter27 .w-tt-pill{display:inline-flex;align-items:stretch;height:46px;border-radius:999px;border:1.5px solid rgba(255,210,122,.65);background:rgba(255,210,122,.05);overflow:hidden;transition:border-color .25s,box-shadow .25s,transform .25s}
+.jr-winter27 .w-tt-pill:hover{border-color:#ffd27a;box-shadow:0 10px 24px -12px rgba(255,210,122,.6);transform:translateY(-2px)}
+.jr-winter27 .w-tt-pill a{display:inline-flex;align-items:center;justify-content:center;color:#ffd27a!important;font-weight:700;transition:background .2s,color .2s}
+.jr-winter27 .w-tt-pill a.v{padding:0 14px 0 20px;font-size:16px;letter-spacing:-.01em}
+.jr-winter27 .w-tt-pill a.d{width:42px;border-left:1px solid rgba(255,210,122,.35)}
+.jr-winter27 .w-tt-pill a.d svg{width:17px;height:17px}
+.jr-winter27 .w-tt-pill a:hover{background:#ffd27a;color:var(--navy)!important}
+@media (max-width:640px){
+.jr-winter27 .w-tt{display:block;max-width:none;margin-top:calc(4 * var(--mo));padding-top:calc(26 * var(--mo))}
+.jr-winter27 .w-tt-lb{font-size:calc(21 * var(--mo));gap:calc(10 * var(--mo));margin-bottom:calc(16 * var(--mo))}
+.jr-winter27 .w-tt-lb svg{width:calc(26 * var(--mo));height:calc(26 * var(--mo))}
+.jr-winter27 .w-tt-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(12 * var(--mo))}
+.jr-winter27 .w-tt-pill{height:calc(76 * var(--mo))}
+.jr-winter27 .w-tt-pill:hover{transform:none}
+.jr-winter27 .w-tt-pill a.v{flex:1;padding:0 0 0 calc(10 * var(--mo));font-size:calc(25 * var(--mo))}
+.jr-winter27 .w-tt-pill a.d{width:calc(58 * var(--mo))}
+.jr-winter27 .w-tt-pill a.d svg{width:calc(24 * var(--mo));height:calc(24 * var(--mo))}
 }`;
 
 /**
