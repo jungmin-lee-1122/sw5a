@@ -9,7 +9,7 @@ import { W27_HTML } from "./winter27Html";
 // 강좌안내(고1·고2·고3) — PDF 대신 페이지 이미지 뷰어로 열기 (PDF 파일은 사이트에 올리지 않음)
 //   이미지: public/winter-guide/2027-g1 · g2 · g3 / 01.webp ~
 //   PDF가 바뀌면 이미지를 다시 뽑아 같은 이름으로 덮어쓰고 GUIDE_VER 값을 바꿔주세요 (브라우저 캐시 갱신용)
-const GUIDE_VER = "1217";
+const GUIDE_VER = "1217b";
 const guide = (g: number, n: number, sub: string) => ({
   title: `2027 수원 윈터스쿨 강좌안내 · 고${g}`,
   sub,
