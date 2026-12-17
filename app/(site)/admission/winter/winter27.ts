@@ -721,6 +721,13 @@ export const W27_CSS = `:host{display:block}
 .jr-winter27 .w-tt-pill a.v{flex:1;padding:0 0 0 calc(10 * var(--mo));font-size:calc(25 * var(--mo))}
 .jr-winter27 .w-tt-pill a.d{width:calc(58 * var(--mo))}
 .jr-winter27 .w-tt-pill a.d svg{width:calc(24 * var(--mo));height:calc(24 * var(--mo))}
+}
+/* 강좌시간표 PDF 준비 전: 버튼 비활성화 (PDF 넣으면 is-off 제거 + data-href를 href로) */
+.jr-winter27 .w-tt-soon{display:inline-flex;align-items:center;height:22px;padding:0 9px;margin-left:4px;border-radius:999px;background:rgba(255,255,255,.1);color:#c9d0e0;font-style:normal;font-size:12px;font-weight:700}
+.jr-winter27 .w-tt.is-off .w-tt-pill{opacity:.42;cursor:not-allowed;box-shadow:none;transform:none}
+.jr-winter27 .w-tt.is-off .w-tt-pill a{pointer-events:none}
+@media (max-width:640px){
+.jr-winter27 .w-tt-soon{height:calc(32 * var(--mo));padding:0 calc(12 * var(--mo));font-size:calc(18 * var(--mo));margin-left:calc(6 * var(--mo))}
 }`;
 
 /**
